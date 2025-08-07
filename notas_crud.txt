@@ -1,0 +1,14 @@
+-mejorar interfas, decorar
+-plantear que quiero que haga mi crud
+-hacer un formulario
+-hacer que el back reciba el formulario
+-buscar como crear rutas 
+-investigar sobre base de datos 
+-modelo vista controlador 
+
+
+
+
+
+
+

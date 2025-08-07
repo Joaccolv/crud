@@ -1,0 +1,60 @@
+<div class="contaniner">
+    <div class="row mt-5px">
+        <H3 class="text-center text-uppercase p-2 mt-5">LISTA DE PERSONA</H3>
+        {{#if personas}}
+       
+        <div class="cold-md-3">
+            <table class="table text-center mx-auto " style="width: 50%;">
+                <thead>
+                    <tr class="table-dark">
+                        <th>Nombre</th>
+                        <th>Apellido</th>
+                        <th>Edad</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {{#each personas}}
+                    <tr>
+                        <td>{{name}}</td>
+                        <td>{{lastname}}</td>
+                        <td>{{age}}</td>
+                        <td>
+                            <div class="btn-group">
+                                <a href="/edit/{{id}}" class="btn btn-warning p-2">
+                                <i class="fa-solid fa-pen"></i>
+                                </a>
+                                <a href="/delete/{{id}}" class="btn btn-danger p-2">
+                                <i class="fa-solid fa-trash"></i>
+                                </a>
+                            </div>
+                        </td>
+                        
+                    </tr>
+                    {{/each}}
+                </tbody>
+                <tfoot>
+                    <tr class="table-dark text-center">
+                        <td colspan="4">REGISTRO DE PERSONA 
+                            <br>
+                            <a href="/add" class="btn btn-light" style="margin-top: 10px;">AGREGAR PERSONA</a>
+                        </td>
+                    </tr>
+                    
+                </tfoot>
+            </table>
+        </div>
+        
+        {{else}}
+            <div class="card text-center mx-auto mt-5" style="width: 350px;">
+                <div class="card-header">
+                    <h3>crear nueva persona</h3>
+                </div>
+                <div class="card-body">
+                    <p>presiona este boton para registrar una persona nueva en la app</p>
+                    <a href="/add" class="btn btn-primary">Ir a crear</a>
+                </div>
+            </div>
+        {{/if}}
+    </div>
+</div>
